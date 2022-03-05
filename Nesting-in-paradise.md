@@ -1,0 +1,1 @@
+Collection of data to deem my server useful or inconvenient 
